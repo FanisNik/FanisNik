@@ -57,9 +57,6 @@ A SwiftUI iOS app for organizing weekly tasks with scheduling, editing, and prof
 ### [Game Night iOS](https://github.com/FanisNik/gamenight-iOS-)
 The Game Night party game ported to iOS using Swift and SwiftUI, fully optimized for mobile experience.
 
-### [Password Generator](https://github.com/FanisNik/PasswordGenerator)
-A Python desktop app using Tkinter to generate secure passwords (4–25 characters) with one click and copy them to the clipboard.
-
 ---
 
 ## Honors & Awards
