@@ -52,7 +52,7 @@ I strive to **design software that is not only functional but also elegant and m
 ## Projects
 
 ### [Task Organizer](https://github.com/FanisNik/TaskOrganizer)
-A SwiftUI iOS app for organizing weekly tasks with scheduling, editing, and profile photo support.
+A weekly planner for iPhone with task colours, a day timeline and weekly progress. Tasks are saved on the device with SwiftData.
 
 ### [Game Night iOS](https://github.com/FanisNik/gamenight-iOS-)
 The Game Night party game ported to iOS using Swift and SwiftUI, fully optimized for mobile experience.
