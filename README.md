@@ -57,6 +57,18 @@ A SwiftUI iOS app for organizing weekly tasks with scheduling, editing, and prof
 ### [Game Night iOS](https://github.com/FanisNik/gamenight-iOS-)
 The Game Night party game ported to iOS using Swift and SwiftUI, fully optimized for mobile experience.
 
+### Kerma *(coming soon)*
+An iPhone budget app that logs every Apple Pay payment through a Shortcuts automation and sorts it into categories on the device with Apple Intelligence.
+
+### Smart Camera *(coming soon)*
+An iPhone camera with a built-in photographer: it finds the best shot in the scene, guides you to it and zooms in when you are there. Runs entirely on the device.
+
+### Doodle Zoo *(coming soon)*
+An iPad app where children draw an animal and watch it come to life, recognised by an on-device classifier I trained and animated the way that animal really moves.
+
+### [Password Generator](https://github.com/FanisNik/PasswordGenerator)
+A Python desktop app that generates strong passwords (4 to 25 characters) with one click and copies them to the clipboard. Tkinter UI.
+
 ---
 
 ## Honors & Awards
