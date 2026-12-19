@@ -1,6 +1,6 @@
 # Hi, I'm Theofanis Nikolaou
 
-## iOS Developer · MSc Software and Systems Engineering, UPM Madrid
+## Software Engineer · iOS & Swift · MSc Software and Systems Engineering, UPM Madrid
 
 I build native iOS apps with Swift and SwiftUI, with a focus on on-device machine learning and clean, simple interfaces.
 
